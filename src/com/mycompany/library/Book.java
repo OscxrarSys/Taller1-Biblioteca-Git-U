@@ -7,7 +7,7 @@ public class Book extends Material {
     public Book(String code, String title, String publicationYear, String author) {
         super(code, title, publicationYear);
         this.author = author;
-        this available = true;
+        this.available = true;
     }
 
     public String getAuthor() { return author ;}
